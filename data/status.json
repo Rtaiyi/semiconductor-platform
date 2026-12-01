@@ -1,28 +1,30 @@
 {
-  "timestamp": "2026-11-30T18:30:44.033893+08:00",
-  "date": "2026-11-30",
-  "time": "18:30:44",
+  "timestamp": "2026-12-02T01:12:03.430950+08:00",
+  "date": "2026-12-02",
+  "time": "01:12:03",
   "overall": "success",
   "total_modules": 3,
   "success_count": 3,
   "failed_count": 0,
-  "total_elapsed": 3.39,
+  "total_elapsed": 67.15,
   "modules": [
     {
       "module": "fetch_a_hk_stocks",
       "description": "A股+港股半导体龙头实时行情",
       "status": "success",
       "exit_code": 0,
-      "elapsed": 2.4,
+      "elapsed": 48.97,
       "stdout_tail": "",
-      "stderr_errors": []
+      "stderr_errors": [
+        "2026-12-01 17:11:45 [ERROR] 批次请求全部失败: ['1.688256', '0.002371', '1.688981']..."
+      ]
     },
     {
       "module": "fetch_global_stocks",
       "description": "全球半导体龙头股价",
       "status": "success",
       "exit_code": 0,
-      "elapsed": 3.39,
+      "elapsed": 18.43,
       "stdout_tail": "",
       "stderr_errors": []
     },
@@ -31,10 +33,10 @@
       "description": "市场基准指数 + 行业数据",
       "status": "success",
       "exit_code": 0,
-      "elapsed": 2.35,
+      "elapsed": 67.15,
       "stdout_tail": "",
       "stderr_errors": [
-        "2026-11-30 10:30:42 [WARNING] 指数获取错误: [{'code': 'DJI', 'name': '道琼斯', 'error': 'API未返回数据'}]"
+        "2026-12-01 17:12:03 [WARNING] 指数获取错误: [{'code': 'DJI', 'name': '道琼斯', 'error': 'API未返回数据'}]"
       ]
     }
   ],
@@ -42,17 +44,17 @@
     "realtime_quotes.json": {
       "exists": true,
       "size_bytes": 17236,
-      "modified": "2026-11-30T18:30:43.016468+08:00"
+      "modified": "2026-12-02T01:10:43.430279+08:00"
     },
     "global_stocks.json": {
       "exists": true,
       "size_bytes": 8315,
-      "modified": "2026-11-30T18:30:26.140750+08:00"
+      "modified": "2026-12-02T01:10:43.430279+08:00"
     },
     "benchmarks.json": {
       "exists": true,
-      "size_bytes": 1815,
-      "modified": "2026-11-30T18:30:42.970505+08:00"
+      "size_bytes": 1827,
+      "modified": "2026-12-02T01:12:03.408275+08:00"
     }
   }
 }
