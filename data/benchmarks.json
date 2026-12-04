@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-04T10:30:19.568526+08:00",
+  "timestamp": "2026-12-04T21:48:27.160390+08:00",
   "date": "2026-12-04",
-  "time": "10:30:19",
+  "time": "21:48:27",
   "total": 8,
   "errors": [
     {
@@ -14,45 +14,45 @@
     {
       "code": "000300",
       "name": "沪深300",
-      "price": 4058.79,
-      "change_pct": -0.03,
-      "change_amt": -1.14,
+      "price": 4005.79,
+      "change_pct": -1.33,
+      "change_amt": -54.14,
       "region": "中国",
       "type": "大盘"
     },
     {
       "code": "000688",
       "name": "科创50",
-      "price": 1392.74,
-      "change_pct": 0.69,
-      "change_amt": 9.54,
+      "price": 1361.08,
+      "change_pct": -1.6,
+      "change_amt": -22.12,
       "region": "中国",
       "type": "科技"
     },
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3663.54,
-      "change_pct": -0.01,
-      "change_amt": -0.48,
+      "price": 3618.69,
+      "change_pct": -1.24,
+      "change_amt": -45.33,
       "region": "中国",
       "type": "大盘"
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 11052.78,
-      "change_pct": 0.16,
-      "change_amt": 17.58,
+      "price": 10701.06,
+      "change_pct": -3.03,
+      "change_amt": -334.14,
       "region": "中国",
       "type": "大盘"
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2471.18,
-      "change_pct": 0.27,
-      "change_amt": 6.67,
+      "price": 2354.09,
+      "change_pct": -4.48,
+      "change_amt": -110.42,
       "region": "中国",
       "type": "成长"
     },
