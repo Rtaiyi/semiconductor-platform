@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-10T23:11:33.460240+08:00",
+  "timestamp": "2026-12-10T23:56:49.481925+08:00",
   "date": "2026-12-10",
-  "time": "23:11:33",
+  "time": "23:56:49",
   "total": 8,
   "errors": [
     {
@@ -59,25 +59,25 @@
     {
       "code": "SPX",
       "name": "标普500",
-      "price": 7182.68,
-      "change_pct": -1.04,
-      "change_amt": -75.39,
+      "price": 7154.2,
+      "change_pct": -1.43,
+      "change_amt": -103.87,
       "region": "美国",
       "type": "大盘"
     },
     {
       "code": "NDX",
       "name": "纳斯达克",
-      "price": 23911.8,
-      "change_pct": -0.63,
-      "change_amt": -151.58,
+      "price": 23752.18,
+      "change_pct": -1.29,
+      "change_amt": -311.2,
       "region": "美国",
       "type": "科技"
     },
     {
       "code": "SOX",
       "name": "费城半导体指数",
-      "price": 9079.223,
+      "price": 9037.012,
       "change_pct": 0.0,
       "change_amt": 0.0,
       "region": "美国",
