@@ -1,44 +1,9 @@
 {
-  "timestamp": "2026-12-09T21:33:10.280160+08:00",
-  "date": "2026-12-09",
-  "time": "21:33:10",
-  "total": 1,
+  "timestamp": "2026-12-10T23:11:33.460240+08:00",
+  "date": "2026-12-10",
+  "time": "23:11:33",
+  "total": 8,
   "errors": [
-    {
-      "code": "000300",
-      "name": "沪深300",
-      "error": "API未返回数据"
-    },
-    {
-      "code": "000688",
-      "name": "科创50",
-      "error": "API未返回数据"
-    },
-    {
-      "code": "000001",
-      "name": "上证指数",
-      "error": "API未返回数据"
-    },
-    {
-      "code": "399001",
-      "name": "深证成指",
-      "error": "API未返回数据"
-    },
-    {
-      "code": "399006",
-      "name": "创业板指",
-      "error": "API未返回数据"
-    },
-    {
-      "code": "SPX",
-      "name": "标普500",
-      "error": "API未返回数据"
-    },
-    {
-      "code": "NDX",
-      "name": "纳斯达克",
-      "error": "API未返回数据"
-    },
     {
       "code": "DJI",
       "name": "道琼斯",
@@ -47,9 +12,72 @@
   ],
   "indices": [
     {
+      "code": "000300",
+      "name": "沪深300",
+      "price": 4016.95,
+      "change_pct": 0.53,
+      "change_amt": 21.1,
+      "region": "中国",
+      "type": "大盘"
+    },
+    {
+      "code": "000688",
+      "name": "科创50",
+      "price": 1387.14,
+      "change_pct": 0.44,
+      "change_amt": 6.14,
+      "region": "中国",
+      "type": "科技"
+    },
+    {
+      "code": "000001",
+      "name": "上证指数",
+      "price": 3652.71,
+      "change_pct": 0.49,
+      "change_amt": 17.64,
+      "region": "中国",
+      "type": "大盘"
+    },
+    {
+      "code": "399001",
+      "name": "深证成指",
+      "price": 10795.1,
+      "change_pct": 1.2,
+      "change_amt": 127.65,
+      "region": "中国",
+      "type": "大盘"
+    },
+    {
+      "code": "399006",
+      "name": "创业板指",
+      "price": 2339.31,
+      "change_pct": 1.52,
+      "change_amt": 35.02,
+      "region": "中国",
+      "type": "成长"
+    },
+    {
+      "code": "SPX",
+      "name": "标普500",
+      "price": 7182.68,
+      "change_pct": -1.04,
+      "change_amt": -75.39,
+      "region": "美国",
+      "type": "大盘"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克",
+      "price": 23911.8,
+      "change_pct": -0.63,
+      "change_amt": -151.58,
+      "region": "美国",
+      "type": "科技"
+    },
+    {
       "code": "SOX",
       "name": "费城半导体指数",
-      "price": 8933.823,
+      "price": 9079.223,
       "change_pct": 0.0,
       "change_amt": 0.0,
       "region": "美国",
