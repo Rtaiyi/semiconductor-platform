@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-18T15:07:06.203597+08:00",
+  "timestamp": "2026-12-18T22:19:20.380792+08:00",
   "date": "2026-12-18",
-  "time": "15:07:06",
+  "time": "22:19:20",
   "overall": "success",
   "total_modules": 3,
   "success_count": 3,
   "failed_count": 0,
-  "total_elapsed": 3.14,
+  "total_elapsed": 4.44,
   "modules": [
     {
       "module": "fetch_a_hk_stocks",
       "description": "A股+港股半导体龙头实时行情",
       "status": "success",
       "exit_code": 0,
-      "elapsed": 3.14,
+      "elapsed": 4.44,
       "stdout_tail": "",
       "stderr_errors": []
     },
@@ -22,7 +22,7 @@
       "description": "全球半导体龙头股价",
       "status": "success",
       "exit_code": 0,
-      "elapsed": 2.39,
+      "elapsed": 2.65,
       "stdout_tail": "",
       "stderr_errors": []
     },
@@ -31,28 +31,28 @@
       "description": "市场基准指数 + 行业数据",
       "status": "success",
       "exit_code": 0,
-      "elapsed": 2.41,
+      "elapsed": 3.74,
       "stdout_tail": "",
       "stderr_errors": [
-        "2026-12-18 07:07:05 [WARNING] 指数获取错误: [{'code': 'DJI', 'name': '道琼斯', 'error': 'API未返回数据'}]"
+        "2026-12-18 14:19:19 [WARNING] 指数获取错误: [{'code': 'DJI', 'name': '道琼斯', 'error': 'API未返回数据'}]"
       ]
     }
   ],
   "output_files": {
     "realtime_quotes.json": {
       "exists": true,
-      "size_bytes": 17237,
-      "modified": "2026-12-18T15:07:06.187444+08:00"
+      "size_bytes": 17241,
+      "modified": "2026-12-18T22:19:20.358761+08:00"
     },
     "global_stocks.json": {
       "exists": true,
       "size_bytes": 8315,
-      "modified": "2026-12-18T15:06:53.764330+08:00"
+      "modified": "2026-12-18T22:19:04.893544+08:00"
     },
     "benchmarks.json": {
       "exists": true,
       "size_bytes": 1818,
-      "modified": "2026-12-18T15:07:05.460299+08:00"
+      "modified": "2026-12-18T22:19:19.653483+08:00"
     }
   }
 }
