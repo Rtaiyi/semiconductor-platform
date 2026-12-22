@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-21T15:48:03.854180+08:00",
-  "date": "2026-12-21",
-  "time": "15:48:03",
+  "timestamp": "2026-12-22T15:26:45.386693+08:00",
+  "date": "2026-12-22",
+  "time": "15:26:45",
   "total": 8,
   "errors": [
     {
@@ -14,70 +14,70 @@
     {
       "code": "000300",
       "name": "沪深300",
-      "price": 3987.46,
-      "change_pct": -0.08,
-      "change_amt": -3.24,
+      "price": 3956.55,
+      "change_pct": -0.78,
+      "change_amt": -30.91,
       "region": "中国",
       "type": "大盘"
     },
     {
       "code": "000688",
       "name": "科创50",
-      "price": 1329.98,
-      "change_pct": -1.04,
-      "change_amt": -13.92,
+      "price": 1280.35,
+      "change_pct": -3.73,
+      "change_amt": -49.63,
       "region": "中国",
       "type": "科技"
     },
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3624.26,
-      "change_pct": 0.12,
-      "change_amt": 4.52,
+      "price": 3603.06,
+      "change_pct": -0.58,
+      "change_amt": -21.2,
       "region": "中国",
       "type": "大盘"
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10833.03,
-      "change_pct": 1.03,
-      "change_amt": 110.48,
+      "price": 10621.37,
+      "change_pct": -1.95,
+      "change_amt": -211.66,
       "region": "中国",
       "type": "大盘"
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2365.32,
-      "change_pct": 1.15,
-      "change_amt": 26.93,
+      "price": 2284.84,
+      "change_pct": -3.4,
+      "change_amt": -80.48,
       "region": "中国",
       "type": "成长"
     },
     {
       "code": "SPX",
       "name": "标普500",
-      "price": 7301.33,
-      "change_pct": 1.46,
-      "change_amt": 104.73,
+      "price": 7349.16,
+      "change_pct": 0.66,
+      "change_amt": 47.83,
       "region": "美国",
       "type": "大盘"
     },
     {
       "code": "NDX",
       "name": "纳斯达克",
-      "price": 24888.18,
-      "change_pct": 1.92,
-      "change_amt": 468.0,
+      "price": 25017.28,
+      "change_pct": 0.52,
+      "change_amt": 129.1,
       "region": "美国",
       "type": "科技"
     },
     {
       "code": "SOX",
       "name": "费城半导体指数",
-      "price": 10194.412,
+      "price": 10125.616,
       "change_pct": 0.0,
       "change_amt": 0.0,
       "region": "美国",
